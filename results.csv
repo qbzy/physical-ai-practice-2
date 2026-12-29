@@ -1,0 +1,6 @@
+﻿name,seconds,successes,episodes,lifted,error_m,iterations,parameter,value,mean_reward,delta_SR,delta_reward
+baseline_300,1360.34,1,10,7,0.25449288392410496,300,-,0,745.83,0.0,0.0
+max_iters_150,731.55,0,10,0,0.3982755683633886,150,-,0,651.14,-0.1,-94.69
+box_target_strong,1382.26,0,10,0,0.3982781688037306,300,box_target,40.0,781.53,-0.1,35.7
+qpos_strong,1220.4,0,10,0,0.398269388751762,300,robot_target_qpos,30.0,4517.93,-0.1,3772.1
+box_target_weak,1516.1,0,10,0,0.31090094359929893,300,box_target,4.0,629.48,-0.1,-116.35
